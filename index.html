@@ -8,11 +8,24 @@
     <body>
         <h1>Tarefas Japão</h1>
 
-        <header>
-            <h1>minhas tarefas</h1>
-        </header>
+         <div class="container"></div>
+            <header>
+                <h1>Minhas tarefas</h1>
+            </header>
 
-        <div class="container"></div>
+            <div class = "add-form">
+                <input type="text" id="task-input" placeholder="Nova Tarefa...">
+                <select id="category-select">
+                    <option value="estudo">Estudo</option>
+                    <option value="codigo">Código</option>
+                    <option value="pessoal">Pessoal</option>
+                    <option value="trabalho">Trabalho</option>
+                </select>
+                <button id="btn-add">Adicionar</button>
+            </div>
 
+            <div id="task-list"></div>
+
+        </div>
 
     </body>
